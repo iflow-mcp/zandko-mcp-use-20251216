@@ -1,5 +1,5 @@
 {
-  "name": "mcp-use",
+  "name": "@iflow-mcp/mcp-use",
   "type": "module",
   "version": "1.0.6",
   "packageManager": "pnpm@10.6.1",
@@ -25,6 +25,9 @@
     "utility",
     "typescript"
   ],
+  "bin": {
+    "mcp-use": "./dist/index.js"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
